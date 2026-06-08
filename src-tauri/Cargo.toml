@@ -1,0 +1,16 @@
+[package]
+name = "youtube-playlist-to-mp3"
+version = "0.1.0"
+edition = "2021"
+description = "Youtube Playlist To Mp3 — Foundry Tools desktop app"
+authors = ["Ross Ward"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+
+[[bin]]
+name = "youtube-playlist-to-mp3"
+path = "src/main.rs"
